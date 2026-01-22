@@ -4,36 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="db137e3c-39c8-4c7f-808b-15d2b0248a08" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/build.gradle.kts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradle.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradlew" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gradlew.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/settings.gradle.kts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/client/HttpConfig.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/client/PetstoreClient.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/dto/CategoryDto.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/dto/OrderDto.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/dto/PetDto.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/dto/TagDto.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/dto/UserDto.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/BaseApiTest.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/PetCrudTest.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/PetFindByStatusTest.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/PetValidationTest.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/StoreOrderTest.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/UserApiTest.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/util/Eventually.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/util/ResourceTracker.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/kotlin/util/TestData.kt" afterDir="false" />
+    <list default="true" id="db137e3c-39c8-4c7f-808b-15d2b0248a08" name="Changes" comment="init">
+      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/store/StoreOrderTest.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/user/UserAuthTest.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/kotlin/tests/user/UserCrudTest.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/client/HttpConfig.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/kotlin/client/HttpConfig.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/client/PetstoreClient.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/kotlin/client/PetstoreClient.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/tests/PetCrudTest.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/kotlin/tests/pet/PetCrudTest.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/tests/PetFindByStatusTest.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/kotlin/tests/pet/PetFindByStatusTest.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/tests/PetValidationTest.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/kotlin/tests/pet/PetValidationTest.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/tests/StoreOrderTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/tests/UserApiTest.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/kotlin/util/TestData.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/kotlin/util/TestData.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,14 +50,29 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SirFerr&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SirFerr/petstore-api-tests&quot;,
+    &quot;accountId&quot;: &quot;c6949820-0530-4a55-aaca-e9f17cc610b7&quot;
+  }
+}</component>
   <component name="GradleScriptDefinitionsStorage" workingDir="$PROJECT_DIR$" gradleHome="C:\Users\ursus\.gradle\wrapper\dists\gradle-8.14-bin\38aieal9i53h9rfe7vjup95b9\gradle-8.14" javaHome="C:\Users\ursus\.jdks\ms-17.0.17" gradleVersion="8.14" />
-  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
-  <component name="KubernetesApiProvider"><![CDATA[{
-  "isMigrated": true
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="Security Analysis" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="38ZT2PrJDNUjlCXYylIJH2cg8ib" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -89,6 +88,8 @@
     "Gradle.PetCrudTest (1).executor": "Run",
     "Gradle.PetCrudTest.POST then GET pet.executor": "Run",
     "Gradle.PetCrudTest.executor": "Run",
+    "Gradle.PetFindByStatusTest.executor": "Run",
+    "Gradle.PetFindByStatusTest.findByStatus.executor": "Run",
     "Gradle.PetSearchParameterizedTest.executor": "Run",
     "Gradle.PetSearchParameterizedTest.findByStatusWorks.executor": "Run",
     "Gradle.PetSearchParameterizedTest.sanity.executor": "Run",
@@ -98,9 +99,11 @@
     "Gradle.UserApiTest (1).executor": "Run",
     "Gradle.UserApiTest.executor": "Run",
     "JUnit.PetCrudTest and 4 more.executor": "Run",
+    "JUnit.PetCrudTest and 5 more.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
@@ -114,12 +117,20 @@
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "editor.preferences.appearance",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.PetCrudTest and 4 more">
-    <configuration name="PetSearchParameterizedTest.findByStatusWorks" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+  <component name="RecentsManager">
+    <key name="K2MoveDeclarationsDialog.RECENT_PACKAGE_KEY">
+      <recent name="tests.user" />
+      <recent name="tests.store" />
+      <recent name="tests.pet" />
+      <recent name="util" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.PetCrudTest and 5 more">
+    <configuration name="PetFindByStatusTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -132,7 +143,34 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;tests.PetSearchParameterizedTest.findByStatusWorks&quot;" />
+            <option value="&quot;tests.pet.PetFindByStatusTest&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="PetFindByStatusTest.findByStatus" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;tests.pet.PetFindByStatusTest.findByStatus&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -159,61 +197,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;tests.PetValidationTest&quot;" />
-          </list>
-        </option>
-        <option name="vmOptions" />
-      </ExternalSystemSettings>
-      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
-      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
-      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
-      <DebugAllEnabled>false</DebugAllEnabled>
-      <RunAsTest>true</RunAsTest>
-      <GradleProfilingDisabled>false</GradleProfilingDisabled>
-      <GradleCoverageDisabled>false</GradleCoverageDisabled>
-      <method v="2" />
-    </configuration>
-    <configuration name="PetValidationTest.createPetWithoutName" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
-      <ExternalSystemSettings>
-        <option name="executionName" />
-        <option name="externalProjectPath" value="$PROJECT_DIR$" />
-        <option name="externalSystemIdString" value="GRADLE" />
-        <option name="scriptParameters" value="" />
-        <option name="taskDescriptions">
-          <list />
-        </option>
-        <option name="taskNames">
-          <list>
-            <option value=":test" />
-            <option value="--tests" />
-            <option value="&quot;tests.PetValidationTest.createPetWithoutName&quot;" />
-          </list>
-        </option>
-        <option name="vmOptions" />
-      </ExternalSystemSettings>
-      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
-      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
-      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
-      <DebugAllEnabled>false</DebugAllEnabled>
-      <RunAsTest>true</RunAsTest>
-      <GradleProfilingDisabled>false</GradleProfilingDisabled>
-      <GradleCoverageDisabled>false</GradleCoverageDisabled>
-      <method v="2" />
-    </configuration>
-    <configuration name="StoreOrderTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
-      <ExternalSystemSettings>
-        <option name="executionName" />
-        <option name="externalProjectPath" value="$PROJECT_DIR$" />
-        <option name="externalSystemIdString" value="GRADLE" />
-        <option name="scriptParameters" value="" />
-        <option name="taskDescriptions">
-          <list />
-        </option>
-        <option name="taskNames">
-          <list>
-            <option value=":test" />
-            <option value="--tests" />
-            <option value="&quot;tests.StoreOrderTest&quot;" />
+            <option value="&quot;tests.pet.PetValidationTest&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -239,11 +223,34 @@
       <option name="MAIN_CLASS_NAME" value="tests.BaseApiTest" />
       <option name="TEST_OBJECT" value="pattern" />
       <patterns>
-        <pattern testClass="tests.PetCrudTest" />
-        <pattern testClass="tests.PetFindByStatusTest" />
-        <pattern testClass="tests.PetValidationTest" />
-        <pattern testClass="tests.StoreOrderTest" />
-        <pattern testClass="tests.UserApiTest" />
+        <pattern testClass="tests.pet.PetCrudTest" />
+        <pattern testClass="tests.pet.PetFindByStatusTest" />
+        <pattern testClass="tests.pet.PetValidationTest" />
+        <pattern testClass="tests.store.StoreOrderTest" />
+        <pattern testClass="tests.user.UserApiTest" />
+      </patterns>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PetCrudTest and 5 more" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="petstore-api-tests.test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.BaseApiTest" />
+      <option name="TEST_OBJECT" value="pattern" />
+      <patterns>
+        <pattern testClass="tests.pet.PetCrudTest" />
+        <pattern testClass="tests.pet.PetFindByStatusTest" />
+        <pattern testClass="tests.pet.PetValidationTest" />
+        <pattern testClass="tests.store.StoreOrderTest" />
+        <pattern testClass="tests.user.UserAuthTest" />
+        <pattern testClass="tests.user.UserCrudTest" />
       </patterns>
       <method v="2">
         <option name="Make" enabled="true" />
@@ -251,11 +258,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.PetCrudTest and 4 more" />
-        <item itemvalue="JUnit.PetCrudTest and 4 more" />
-        <item itemvalue="Gradle.PetValidationTest.createPetWithoutName" />
-        <item itemvalue="JUnit.PetCrudTest and 4 more" />
-        <item itemvalue="JUnit.PetCrudTest and 4 more" />
+        <item itemvalue="JUnit.PetCrudTest and 5 more" />
+        <item itemvalue="Gradle.PetFindByStatusTest.findByStatus" />
+        <item itemvalue="JUnit.PetCrudTest and 5 more" />
+        <item itemvalue="JUnit.PetCrudTest and 5 more" />
+        <item itemvalue="Gradle.PetFindByStatusTest" />
       </list>
     </recent_temporary>
   </component>
@@ -274,11 +281,36 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1769005886041</updated>
-      <workItem from="1769005887023" duration="5005000" />
+      <workItem from="1769005887023" duration="5576000" />
+      <workItem from="1769060956885" duration="5867000" />
     </task>
+    <task id="LOCAL-00001" summary="init">
+      <option name="closed" value="true" />
+      <created>1769011377824</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1769011377824</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init" />
+    <option name="LAST_COMMIT_MESSAGE" value="init" />
   </component>
 </project>

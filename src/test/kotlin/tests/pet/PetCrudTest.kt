@@ -1,10 +1,11 @@
-package tests
+package tests.pet
 
 import kotlinx.coroutines.runBlocking
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.DisplayName
 import org.junit.jupiter.api.Tag
 import org.junit.jupiter.api.Test
+import tests.BaseApiTest
 import util.TestData
 import util.eventually
 

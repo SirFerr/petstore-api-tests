@@ -13,7 +13,11 @@ import io.ktor.client.request.*
 import io.ktor.client.statement.*
 import io.ktor.http.*
 import io.ktor.serialization.kotlinx.json.json
+import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.decodeFromJsonElement
+import kotlinx.serialization.json.jsonArray
 import org.slf4j.LoggerFactory
 
 class PetstoreClient : AutoCloseable {
@@ -75,12 +79,23 @@ class PetstoreClient : AutoCloseable {
     suspend fun deletePet(petId: Long, apiKey: String? = null): HttpStatusCode =
         http.delete("$baseUrl/pet/$petId") { apiKey?.let { header("api_key", it) } }.status
 
+
+    private val lenientJson = Json {
+        ignoreUnknownKeys = true
+        isLenient = true
+        coerceInputValues = true
+        explicitNulls = false
+    }
+
     suspend fun findByStatus(statuses: List<String>): Pair<HttpStatusCode, List<PetDto>?> {
         val resp = http.get("$baseUrl/pet/findByStatus") {
             statuses.forEach { parameter("status", it) }
         }
-        return resp.status to resp.bodyOrNull()
+        if (!resp.status.isSuccess()) return resp.status to null
+
+        return resp.status to resp.decodeJsonArrayLenientOrNull<PetDto>(lenientJson)
     }
+
 
     suspend fun updatePetWithForm(petId: Long, name: String? = null, status: String? = null): HttpStatusCode =
         http.post("$baseUrl/pet/$petId") {
@@ -163,4 +178,13 @@ class PetstoreClient : AutoCloseable {
 
     private suspend inline fun <reified T> HttpResponse.bodyOrNull(): T? =
         runCatching { this.body<T>() }.getOrNull()
+
+
+    private suspend inline fun <reified T> HttpResponse.decodeJsonArrayLenientOrNull(
+        json: Json
+    ): List<T>? {
+        val text = bodyAsText()
+        val arr = runCatching { json.parseToJsonElement(text).jsonArray }.getOrNull() ?: return null
+        return arr.mapNotNull { runCatching { json.decodeFromJsonElement<T>(it) }.getOrNull() }
+    }
 }

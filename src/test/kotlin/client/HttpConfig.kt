@@ -2,7 +2,7 @@ package client
 
 object HttpConfig {
     val baseUrl: String =
-        System.getProperty("petstore.baseUrl", "https://petstore.swagger.io/v2")
+        System.getProperty("petstore.baseUrl+", "https://petstore.swagger.io/v2")
 
     val connectTimeoutMs: Long =
         System.getProperty("petstore.connectTimeoutMs", "5000").toLong()

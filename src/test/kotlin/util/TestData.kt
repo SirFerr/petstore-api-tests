@@ -51,7 +51,7 @@ object TestData {
     }
 
     private fun nextId(): Long =
-        System.currentTimeMillis() + rnd.nextInt(0, 1_000_000)
+        rnd.nextLong(0, Long.MAX_VALUE)
 }
 
 private fun <T> List<T>.random(rnd: Random): T = this[rnd.nextInt(this.size)]
