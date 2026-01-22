@@ -176,10 +176,51 @@ class PetstoreClient : AutoCloseable {
 
     override fun close() = http.close()
 
+    /**
+     * Безопасно десериализует тело HTTP-ответа в указанный тип.
+     *
+     *
+     * <p>
+     * В случае любой ошибки при чтении или преобразовании тела ответа
+     * (например, некорректный JSON или несовпадение схемы),
+     * метод возвращает {@code null} вместо выброса исключения.
+     * </p>
+     *
+     * @param T ожидаемый тип тела ответа
+     * @return десериализованное тело ответа или {@code null} при ошибке
+     */
     private suspend inline fun <reified T> HttpResponse.bodyOrNull(): T? =
         runCatching { this.body<T>() }.getOrNull()
 
-
+    /**
+     * Выполняет "мягкую" (lenient) десериализацию JSON-массива из тела HTTP-ответа.
+     *
+     * <p>
+     * Метод предназначен для работы с публичными или нестабильными API,
+     * которые могут возвращать неконсистентные данные, некорректные элементы
+     * или частично повреждённые объекты внутри JSON-массива.
+     * </p>
+     *
+     * <p>
+     * Алгоритм работы:
+     * <ul>
+     *   <li>читает тело ответа как строку;</li>
+     *   <li>пытается распарсить его как JSON-массив;</li>
+     *   <li>десериализует каждый элемент массива отдельно;</li>
+     *   <li>пропускает элементы, которые не удалось корректно преобразовать.</li>
+     * </ul>
+     * </p>
+     *
+     * <p>
+     * Если тело ответа не является валидным JSON-массивом,
+     * метод возвращает {@code null}.
+     * </p>
+     *
+     * @param T тип элементов JSON-массива
+     * @param json экземпляр {@link Json} с настроенным lenient-режимом
+     * @return список успешно десериализованных элементов или {@code null},
+     *         если тело ответа не удалось распарсить как JSON-массив
+     */
     private suspend inline fun <reified T> HttpResponse.decodeJsonArrayLenientOrNull(
         json: Json
     ): List<T>? {
@@ -187,4 +228,5 @@ class PetstoreClient : AutoCloseable {
         val arr = runCatching { json.parseToJsonElement(text).jsonArray }.getOrNull() ?: return null
         return arr.mapNotNull { runCatching { json.decodeFromJsonElement<T>(it) }.getOrNull() }
     }
+
 }

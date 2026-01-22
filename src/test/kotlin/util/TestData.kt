@@ -5,9 +5,32 @@ import dto.*
 import java.time.Instant
 import java.util.Random
 
+/**
+ * Генератор тестовых данных для автотестов API Petstore.
+ *
+ * <p>
+ * Предназначен для централизованного создания валидных DTO-объектов
+ * (питомцы, заказы, пользователи), используемых в автотестах.
+ * </p>
+ *
+ * <p>
+ * Все идентификаторы генерируются псевдослучайно с использованием
+ * общего {@link Random}, инициализированного seed’ом из конфигурации.
+ * </p>
+ */
 object TestData {
+
+    /** Генератор псевдослучайных чисел с фиксированным seed для воспроизводимости тестов */
     private val rnd = Random(HttpConfig.seed)
 
+    /**
+     * Создаёт тестового питомца с валидным набором данных.
+     *
+     * @param status статус питомца (available, pending, sold);
+     *               если не задан, выбирается случайное допустимое значение
+     * @param withTags признак, определяющий, будут ли добавлены теги питомцу
+     * @return экземпляр {@link PetDto} с заполненными полями
+     */
     fun newPet(
         status: String? = listOf("available", "pending", "sold").random(rnd),
         withTags: Boolean = true
@@ -23,6 +46,12 @@ object TestData {
         )
     }
 
+    /**
+     * Создаёт тестовый заказ для указанного питомца.
+     *
+     * @param petId идентификатор питомца, к которому относится заказ
+     * @return экземпляр {@link OrderDto} с валидными случайными значениями
+     */
     fun newOrder(petId: Long): OrderDto {
         val id = nextId()
         return OrderDto(
@@ -35,6 +64,11 @@ object TestData {
         )
     }
 
+    /**
+     * Создаёт тестового пользователя с уникальными значениями полей.
+     *
+     * @return экземпляр {@link UserDto}, готовый для использования в API-тестах
+     */
     fun newUser(): UserDto {
         val id = nextId()
         val username = "user_$id"
@@ -50,8 +84,25 @@ object TestData {
         )
     }
 
+    /**
+     * Генерирует псевдослучайный идентификатор.
+     *
+     * <p>
+     * Используется для создания уникальных ID сущностей в рамках тестов.
+     * </p>
+     *
+     * @return случайное положительное значение {@link Long}
+     */
     private fun nextId(): Long =
         rnd.nextLong(0, Long.MAX_VALUE)
 }
 
-private fun <T> List<T>.random(rnd: Random): T = this[rnd.nextInt(this.size)]
+/**
+ * Расширение для выбора случайного элемента из списка
+ * с использованием переданного генератора случайных чисел.
+ *
+ * @param rnd генератор псевдослучайных чисел
+ * @return случайный элемент списка
+ */
+private fun <T> List<T>.random(rnd: Random): T =
+    this[rnd.nextInt(this.size)]
